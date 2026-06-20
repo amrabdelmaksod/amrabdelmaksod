@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Amr Mostafa 👋
 
-<!--
-**amrabdelmaksod/amrabdelmaksod** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Backend Engineer with 5+ years of experience building cloud-native applications, distributed systems, and scalable microservices using .NET and Microsoft Azure.
 
-Here are some ideas to get you started:
+Currently contributing to the modernization of a platform serving 4M+ users, focusing on microservices, event-driven architecture, distributed caching, and backend performance optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+
+* C#
+* .NET / ASP.NET Core
+* Microsoft Azure
+* Azure Functions
+* Azure Service Bus
+* Azure Event Grid
+* SQL Server
+* PostgreSQL
+* Redis
+* Docker
+* Microservices
+* CQRS
+* Domain-Driven Design (DDD)
+
+## What I'm Working On
+
+* Building scalable backend systems
+* Event-driven architectures
+* Cloud-native applications on Azure
+* Real-time systems and distributed platforms
+
+## Connect With Me
+
+* LinkedIn: linkedin.com/in/amr-abd-elmaksod
+* GitHub: github.com/amrabdelmaksod
+* Email: [amrabdelmaksod9@gmail.com](mailto:amrabdelmaksod9@gmail.com)
